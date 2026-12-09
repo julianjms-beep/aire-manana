@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:2026-11-28-st47-en@aire-manana
-DTSTAMP:20261208T054720Z
+DTSTAMP:20261209T025451Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:🟡 Outdoor OK\, keep an eye · 40 µg/m³ (measured 40)
@@ -24,7 +24,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-st47-en@aire-manana
-DTSTAMP:20261208T054720Z
+DTSTAMP:20261209T025451Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:🟡 Outdoor OK\, keep an eye · 35 µg/m³ (measured 25)
@@ -37,7 +37,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-02-st47-en@aire-manana
-DTSTAMP:20261208T054720Z
+DTSTAMP:20261209T025451Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:🟡 Outdoor OK\, keep an eye · 44 µg/m³ (measured 50)
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-04-st47-en@aire-manana
-DTSTAMP:20261208T054720Z
+DTSTAMP:20261209T025451Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:🟡 Outdoor OK\, keep an eye · 44 µg/m³ (measured 43)
@@ -63,12 +63,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-09-st47-en@aire-manana
-DTSTAMP:20261208T054720Z
+DTSTAMP:20261209T025451Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:🔴 PE indoors · 56 µg/m³
 DESCRIPTION:Move PE and recess indoors.\nLikely range: 39–79 µg/m³\nCha
- nce above the EU limit (50 µg/m³): 66 %\nCleanest school hours: 14:00–
+ nce above the EU limit (50 µg/m³): 66 %\nhttps://julianjms-beep.github.i
+ o/aire-manana/?st=47&lang=en\nPrototype\, not medical advice.
+URL:https://julianjms-beep.github.io/aire-manana/?st=47&lang=en
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-10-st47-en@aire-manana
+DTSTAMP:20261209T025451Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:🔴 PE indoors · 56 µg/m³
+DESCRIPTION:Move PE and recess indoors.\nLikely range: 39–80 µg/m³\nCha
+ nce above the EU limit (50 µg/m³): 68 %\nCleanest school hours: 14:00–
  16:00 (typical shape of the day)\nhttps://julianjms-beep.github.io/aire-ma
  nana/?st=47&lang=en\nPrototype\, not medical advice.
 URL:https://julianjms-beep.github.io/aire-manana/?st=47&lang=en

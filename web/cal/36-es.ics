@@ -10,21 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:2026-11-25-st36-es@aire-manana
-DTSTAMP:20261208T054720Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:🟢 EF fuera: sí · 20 µg/m³ (medido 13)
-DESCRIPTION:Educación Física y recreo\, al aire libre.\nRango probable: 1
- 4–29 µg/m³\nProbabilidad de superar el límite UE (50 µg/m³): <1 %\n
- https://julianjms-beep.github.io/aire-manana/?st=36&lang=es\nPrototipo\, n
- o es consejo médico.
-URL:https://julianjms-beep.github.io/aire-manana/?st=36&lang=es
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-26-st36-es@aire-manana
-DTSTAMP:20261208T054720Z
+DTSTAMP:20261209T025451Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:🟢 EF fuera: sí · 23 µg/m³ (medido 33)
@@ -37,7 +24,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-st36-es@aire-manana
-DTSTAMP:20261208T054720Z
+DTSTAMP:20261209T025451Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:🟢 EF fuera: sí · 34 µg/m³ (medido 34)
@@ -50,7 +37,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-st36-es@aire-manana
-DTSTAMP:20261208T054720Z
+DTSTAMP:20261209T025451Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:🟢 EF fuera: sí · 31 µg/m³ (medido 22)
@@ -63,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-02-st36-es@aire-manana
-DTSTAMP:20261208T054720Z
+DTSTAMP:20261209T025451Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:🟡 EF fuera\, vigilar · 41 µg/m³ (medido 43)
@@ -76,7 +63,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-04-st36-es@aire-manana
-DTSTAMP:20261208T054720Z
+DTSTAMP:20261209T025451Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:🟡 EF fuera\, vigilar · 39 µg/m³ (medido 31)
@@ -89,12 +76,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-09-st36-es@aire-manana
-DTSTAMP:20261208T054720Z
+DTSTAMP:20261209T025451Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:🟢 EF fuera: sí · 31 µg/m³
 DESCRIPTION:Educación Física y recreo\, al aire libre.\nRango probable: 2
- 1–43 µg/m³\nProbabilidad de superar el límite UE (50 µg/m³): 5 %\nH
+ 1–43 µg/m³\nProbabilidad de superar el límite UE (50 µg/m³): 5 %\nh
+ ttps://julianjms-beep.github.io/aire-manana/?st=36&lang=es\nPrototipo\, no
+  es consejo médico.
+URL:https://julianjms-beep.github.io/aire-manana/?st=36&lang=es
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-10-st36-es@aire-manana
+DTSTAMP:20261209T025451Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:🔴 EF dentro · 52 µg/m³
+DESCRIPTION:Educación Física y recreo\, mejor dentro.\nRango probable: 36
+ –73 µg/m³\nProbabilidad de superar el límite UE (50 µg/m³): 55 %\nH
  oras más limpias del horario escolar: 14:00–16:00 (forma típica del d
  ía)\nhttps://julianjms-beep.github.io/aire-manana/?st=36&lang=es\nPrototi
  po\, no es consejo médico.
