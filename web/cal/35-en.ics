@@ -9,16 +9,4 @@ X-WR-CALDESC:Tomorrow's NO₂ at Plaza del Carmen\, Madrid. Updated every e
 X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
-BEGIN:VEVENT
-UID:2026-11-26-st35-en@aire-manana
-DTSTAMP:20261209T025451Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261127
-SUMMARY:🟢 Outdoor PE OK · 31 µg/m³
-DESCRIPTION:Outdoor PE and recess are fine.\nLikely range: 21–44 µg/m³\
- nChance above the EU limit (50 µg/m³): 6 %\nhttps://julianjms-beep.githu
- b.io/aire-manana/?st=35&lang=en\nPrototype\, not medical advice.
-URL:https://julianjms-beep.github.io/aire-manana/?st=35&lang=en
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

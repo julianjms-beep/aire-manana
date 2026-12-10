@@ -9,17 +9,4 @@ X-WR-CALDESC:El NO₂ de mañana en Plaza del Carmen (Madrid). Se actualiza
 X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
-BEGIN:VEVENT
-UID:2026-11-26-st35-es@aire-manana
-DTSTAMP:20261209T025451Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261127
-SUMMARY:🟢 EF fuera: sí · 31 µg/m³
-DESCRIPTION:Educación Física y recreo\, al aire libre.\nRango probable: 2
- 1–44 µg/m³\nProbabilidad de superar el límite UE (50 µg/m³): 6 %\nh
- ttps://julianjms-beep.github.io/aire-manana/?st=35&lang=es\nPrototipo\, no
-  es consejo médico.
-URL:https://julianjms-beep.github.io/aire-manana/?st=35&lang=es
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR
