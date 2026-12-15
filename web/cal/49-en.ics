@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:2026-12-02-st49-en@aire-manana
-DTSTAMP:20261214T071056Z
+DTSTAMP:20261215T132922Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:🟡 Outdoor OK\, keep an eye · 35 µg/m³ (measured 46)
@@ -24,7 +24,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-04-st49-en@aire-manana
-DTSTAMP:20261214T071056Z
+DTSTAMP:20261215T132922Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:🟡 Outdoor OK\, keep an eye · 40 µg/m³ (measured 30)
@@ -37,7 +37,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-09-st49-en@aire-manana
-DTSTAMP:20261214T071056Z
+DTSTAMP:20261215T132922Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:🟡 Outdoor OK\, keep an eye · 36 µg/m³ (measured 49)
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-10-st49-en@aire-manana
-DTSTAMP:20261214T071056Z
+DTSTAMP:20261215T132922Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:🔴 PE indoors · 50 µg/m³ (measured 48)
@@ -62,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-11-st49-en@aire-manana
-DTSTAMP:20261214T071056Z
+DTSTAMP:20261215T132922Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:🟡 Outdoor OK\, keep an eye · 44 µg/m³ (measured 44)
@@ -75,7 +75,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-st49-en@aire-manana
-DTSTAMP:20261214T071056Z
+DTSTAMP:20261215T132922Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:🟡 Outdoor OK\, keep an eye · 39 µg/m³ (measured 43)
@@ -88,7 +88,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-13-st49-en@aire-manana
-DTSTAMP:20261214T071056Z
+DTSTAMP:20261215T132922Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:🟡 Outdoor OK\, keep an eye · 40 µg/m³ (measured 38)
@@ -101,10 +101,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-14-st49-en@aire-manana
-DTSTAMP:20261214T071056Z
+DTSTAMP:20261215T132922Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
-SUMMARY:🔴 PE indoors · 50 µg/m³
+SUMMARY:🔴 PE indoors · 50 µg/m³ (measured 52)
 DESCRIPTION:Move PE and recess indoors.\nLikely range: 34–70 µg/m³\nCha
  nce above the EU limit (50 µg/m³): 49 %\nhttps://julianjms-beep.github.i
  o/aire-manana/?st=49&lang=en\nPrototype\, not medical advice.
@@ -113,14 +113,26 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-15-st49-en@aire-manana
-DTSTAMP:20261214T071056Z
+DTSTAMP:20261215T132922Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:🔴 PE indoors · 52 µg/m³
 DESCRIPTION:Move PE and recess indoors.\nLikely range: 36–73 µg/m³\nCha
- nce above the EU limit (50 µg/m³): 54 %\nCleanest school hours: 15:00–
- 17:00 (typical shape of the day)\nhttps://julianjms-beep.github.io/aire-ma
- nana/?st=49&lang=en\nPrototype\, not medical advice.
+ nce above the EU limit (50 µg/m³): 54 %\nhttps://julianjms-beep.github.i
+ o/aire-manana/?st=49&lang=en\nPrototype\, not medical advice.
+URL:https://julianjms-beep.github.io/aire-manana/?st=49&lang=en
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-16-st49-en@aire-manana
+DTSTAMP:20261215T132922Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:🟡 Outdoor OK\, keep an eye · 44 µg/m³
+DESCRIPTION:Outdoor activity is fine — keep an eye on it.\nLikely range: 
+ 30–63 µg/m³\nChance above the EU limit (50 µg/m³): 31 %\nCleanest sc
+ hool hours: 15:00–17:00 (typical shape of the day)\nhttps://julianjms-be
+ ep.github.io/aire-manana/?st=49&lang=en\nPrototype\, not medical advice.
 URL:https://julianjms-beep.github.io/aire-manana/?st=49&lang=en
 TRANSP:TRANSPARENT
 END:VEVENT
