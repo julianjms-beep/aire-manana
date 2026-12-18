@@ -10,20 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:2026-12-04-st4-en@aire-manana
-DTSTAMP:20261217T212942Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:🟢 Outdoor PE OK · 34 µg/m³ (measured 30)
-DESCRIPTION:Outdoor PE and recess are fine.\nLikely range: 24–49 µg/m³\
- nChance above the EU limit (50 µg/m³): 9 %\nhttps://julianjms-beep.githu
- b.io/aire-manana/?st=4&lang=en\nPrototype\, not medical advice.
-URL:https://julianjms-beep.github.io/aire-manana/?st=4&lang=en
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-09-st4-en@aire-manana
-DTSTAMP:20261217T212942Z
+DTSTAMP:20261218T211827Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:🟡 Outdoor OK\, keep an eye · 42 µg/m³ (measured 45)
@@ -36,7 +24,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-10-st4-en@aire-manana
-DTSTAMP:20261217T212942Z
+DTSTAMP:20261218T211827Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:🟡 Outdoor OK\, keep an eye · 43 µg/m³ (measured 42)
@@ -49,7 +37,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-11-st4-en@aire-manana
-DTSTAMP:20261217T212942Z
+DTSTAMP:20261218T211827Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:🟡 Outdoor OK\, keep an eye · 40 µg/m³ (measured 38)
@@ -62,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-st4-en@aire-manana
-DTSTAMP:20261217T212942Z
+DTSTAMP:20261218T211827Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:🟢 Outdoor PE OK · 33 µg/m³ (measured 35)
@@ -74,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-13-st4-en@aire-manana
-DTSTAMP:20261217T212942Z
+DTSTAMP:20261218T211827Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:🟢 Outdoor PE OK · 33 µg/m³ (measured 34)
@@ -86,7 +74,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-14-st4-en@aire-manana
-DTSTAMP:20261217T212942Z
+DTSTAMP:20261218T211827Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:🟡 Outdoor OK\, keep an eye · 40 µg/m³ (measured 40)
@@ -99,7 +87,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-15-st4-en@aire-manana
-DTSTAMP:20261217T212942Z
+DTSTAMP:20261218T211827Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:🟡 Outdoor OK\, keep an eye · 40 µg/m³ (measured 42)
@@ -112,7 +100,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-16-st4-en@aire-manana
-DTSTAMP:20261217T212942Z
+DTSTAMP:20261218T211827Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:🟡 Outdoor OK\, keep an eye · 41 µg/m³ (measured 41)
@@ -125,10 +113,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-st4-en@aire-manana
-DTSTAMP:20261217T212942Z
+DTSTAMP:20261218T211827Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-SUMMARY:🟢 Outdoor PE OK · 27 µg/m³
+SUMMARY:🟢 Outdoor PE OK · 27 µg/m³ (measured 24)
 DESCRIPTION:Outdoor PE and recess are fine.\nLikely range: 19–39 µg/m³\
  nChance above the EU limit (50 µg/m³): 3 %\nhttps://julianjms-beep.githu
  b.io/aire-manana/?st=4&lang=en\nPrototype\, not medical advice.
@@ -137,14 +125,27 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-st4-en@aire-manana
-DTSTAMP:20261217T212942Z
+DTSTAMP:20261218T211827Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:🟢 Outdoor PE OK · 20 µg/m³
 DESCRIPTION:Outdoor PE and recess are fine.\nLikely range: 14–29 µg/m³\
- nChance above the EU limit (50 µg/m³): <1 %\nCleanest school hours: 14:0
- 0–16:00 (typical shape of the day)\nhttps://julianjms-beep.github.io/air
- e-manana/?st=4&lang=en\nPrototype\, not medical advice.
+ nChance above the EU limit (50 µg/m³): <1 %\nhttps://julianjms-beep.gith
+ ub.io/aire-manana/?st=4&lang=en\nPrototype\, not medical advice.
+URL:https://julianjms-beep.github.io/aire-manana/?st=4&lang=en
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-st4-en@aire-manana
+DTSTAMP:20261218T211827Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:🟢 Outdoor PE OK · 12 µg/m³
+DESCRIPTION:Outdoor PE and recess are fine.\nLikely range: 8–17 µg/m³\n
+ Chance above the EU limit (50 µg/m³): <1 %\nCleanest daytime hours (no s
+ chool tomorrow): 15:00–17:00 (typical shape of the day)\nhttps://julianj
+ ms-beep.github.io/aire-manana/?st=4&lang=en\nPrototype\, not medical advic
+ e.
 URL:https://julianjms-beep.github.io/aire-manana/?st=4&lang=en
 TRANSP:TRANSPARENT
 END:VEVENT
