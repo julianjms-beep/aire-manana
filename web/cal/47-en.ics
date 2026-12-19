@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:2026-12-09-st47-en@aire-manana
-DTSTAMP:20261218T211827Z
+DTSTAMP:20261219T203009Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:🔴 PE indoors · 56 µg/m³ (measured 58)
@@ -23,7 +23,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-10-st47-en@aire-manana
-DTSTAMP:20261218T211827Z
+DTSTAMP:20261219T203009Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:🔴 PE indoors · 56 µg/m³ (measured 63)
@@ -35,7 +35,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-11-st47-en@aire-manana
-DTSTAMP:20261218T211827Z
+DTSTAMP:20261219T203009Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:🔴 PE indoors · 53 µg/m³ (measured 55)
@@ -47,7 +47,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-st47-en@aire-manana
-DTSTAMP:20261218T211827Z
+DTSTAMP:20261219T203009Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:🟡 Outdoor OK\, keep an eye · 44 µg/m³ (measured 50)
@@ -60,7 +60,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-13-st47-en@aire-manana
-DTSTAMP:20261218T211827Z
+DTSTAMP:20261219T203009Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:🔴 PE indoors · 46 µg/m³ (measured 46)
@@ -72,7 +72,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-14-st47-en@aire-manana
-DTSTAMP:20261218T211827Z
+DTSTAMP:20261219T203009Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:🔴 PE indoors · 57 µg/m³ (measured 54)
@@ -84,7 +84,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-15-st47-en@aire-manana
-DTSTAMP:20261218T211827Z
+DTSTAMP:20261219T203009Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:🔴 PE indoors · 54 µg/m³ (measured 56)
@@ -96,7 +96,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-16-st47-en@aire-manana
-DTSTAMP:20261218T211827Z
+DTSTAMP:20261219T203009Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:🔴 PE indoors · 53 µg/m³ (measured 55)
@@ -108,7 +108,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-st47-en@aire-manana
-DTSTAMP:20261218T211827Z
+DTSTAMP:20261219T203009Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:🟡 Outdoor OK\, keep an eye · 38 µg/m³ (measured 28)
@@ -121,10 +121,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-st47-en@aire-manana
-DTSTAMP:20261218T211827Z
+DTSTAMP:20261219T203009Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-SUMMARY:🟢 Outdoor PE OK · 26 µg/m³
+SUMMARY:🟢 Outdoor PE OK · 26 µg/m³ (measured 17)
 DESCRIPTION:Outdoor PE and recess are fine.\nLikely range: 18–37 µg/m³\
  nChance above the EU limit (50 µg/m³): 2 %\nhttps://julianjms-beep.githu
  b.io/aire-manana/?st=47&lang=en\nPrototype\, not medical advice.
@@ -133,15 +133,27 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-st47-en@aire-manana
-DTSTAMP:20261218T211827Z
+DTSTAMP:20261219T203009Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:🟢 Outdoor PE OK · 14 µg/m³
 DESCRIPTION:Outdoor PE and recess are fine.\nLikely range: 10–20 µg/m³\
- nChance above the EU limit (50 µg/m³): <1 %\nCleanest daytime hours (no 
- school tomorrow): 15:00–17:00 (typical shape of the day)\nhttps://julian
- jms-beep.github.io/aire-manana/?st=47&lang=en\nPrototype\, not medical adv
- ice.
+ nChance above the EU limit (50 µg/m³): <1 %\nhttps://julianjms-beep.gith
+ ub.io/aire-manana/?st=47&lang=en\nPrototype\, not medical advice.
+URL:https://julianjms-beep.github.io/aire-manana/?st=47&lang=en
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-st47-en@aire-manana
+DTSTAMP:20261219T203009Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:🟢 Outdoor PE OK · 10 µg/m³
+DESCRIPTION:Outdoor PE and recess are fine.\nLikely range: 6–14 µg/m³\n
+ Chance above the EU limit (50 µg/m³): <1 %\nCleanest daytime hours (no s
+ chool tomorrow): 14:00–16:00 (typical shape of the day)\nhttps://julianj
+ ms-beep.github.io/aire-manana/?st=47&lang=en\nPrototype\, not medical advi
+ ce.
 URL:https://julianjms-beep.github.io/aire-manana/?st=47&lang=en
 TRANSP:TRANSPARENT
 END:VEVENT

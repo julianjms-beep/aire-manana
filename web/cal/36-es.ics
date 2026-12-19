@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:2026-12-09-st36-es@aire-manana
-DTSTAMP:20261218T211827Z
+DTSTAMP:20261219T203009Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:🟢 EF fuera: sí · 31 µg/m³ (medido 46)
@@ -24,7 +24,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-10-st36-es@aire-manana
-DTSTAMP:20261218T211827Z
+DTSTAMP:20261219T203009Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:🔴 EF dentro · 52 µg/m³ (medido 44)
@@ -37,7 +37,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-11-st36-es@aire-manana
-DTSTAMP:20261218T211827Z
+DTSTAMP:20261219T203009Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:🟡 EF fuera\, vigilar · 44 µg/m³ (medido 41)
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-st36-es@aire-manana
-DTSTAMP:20261218T211827Z
+DTSTAMP:20261219T203009Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:🟡 EF fuera\, vigilar · 40 µg/m³ (medido 48)
@@ -63,7 +63,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-13-st36-es@aire-manana
-DTSTAMP:20261218T211827Z
+DTSTAMP:20261219T203009Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:🟡 EF fuera\, vigilar · 41 µg/m³ (medido 42)
@@ -76,7 +76,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-14-st36-es@aire-manana
-DTSTAMP:20261218T211827Z
+DTSTAMP:20261219T203009Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:🔴 EF dentro · 51 µg/m³ (medido 47)
@@ -89,7 +89,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-15-st36-es@aire-manana
-DTSTAMP:20261218T211827Z
+DTSTAMP:20261219T203009Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:🔴 EF dentro · 52 µg/m³ (medido 42)
@@ -102,7 +102,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-16-st36-es@aire-manana
-DTSTAMP:20261218T211827Z
+DTSTAMP:20261219T203009Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:🟡 EF fuera\, vigilar · 42 µg/m³ (medido 44)
@@ -115,7 +115,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-st36-es@aire-manana
-DTSTAMP:20261218T211827Z
+DTSTAMP:20261219T203009Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:🟢 EF fuera: sí · 32 µg/m³ (medido 23)
@@ -128,10 +128,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-st36-es@aire-manana
-DTSTAMP:20261218T211827Z
+DTSTAMP:20261219T203009Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-SUMMARY:🟢 EF fuera: sí · 21 µg/m³
+SUMMARY:🟢 EF fuera: sí · 21 µg/m³ (medido 13)
 DESCRIPTION:Educación Física y recreo\, al aire libre.\nRango probable: 1
  4–30 µg/m³\nProbabilidad de superar el límite UE (50 µg/m³): <1 %\n
  https://julianjms-beep.github.io/aire-manana/?st=36&lang=es\nPrototipo\, n
@@ -141,15 +141,28 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-st36-es@aire-manana
-DTSTAMP:20261218T211827Z
+DTSTAMP:20261219T203009Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:🟢 EF fuera: sí · 10 µg/m³
 DESCRIPTION:Educación Física y recreo\, al aire libre.\nRango probable: 6
- –14 µg/m³\nProbabilidad de superar el límite UE (50 µg/m³): <1 %\nH
- oras más limpias del día (mañana no hay cole): 15:00–17:00 (forma tí
- pica del día)\nhttps://julianjms-beep.github.io/aire-manana/?st=36&lang=e
- s\nPrototipo\, no es consejo médico.
+ –14 µg/m³\nProbabilidad de superar el límite UE (50 µg/m³): <1 %\nh
+ ttps://julianjms-beep.github.io/aire-manana/?st=36&lang=es\nPrototipo\, no
+  es consejo médico.
+URL:https://julianjms-beep.github.io/aire-manana/?st=36&lang=es
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-st36-es@aire-manana
+DTSTAMP:20261219T203009Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:🟢 EF fuera: sí · 6 µg/m³
+DESCRIPTION:Educación Física y recreo\, al aire libre.\nRango probable: 4
+ –8 µg/m³\nProbabilidad de superar el límite UE (50 µg/m³): <1 %\nHo
+ ras más limpias del día (mañana no hay cole): 15:00–17:00 (forma típ
+ ica del día)\nhttps://julianjms-beep.github.io/aire-manana/?st=36&lang=es
+ \nPrototipo\, no es consejo médico.
 URL:https://julianjms-beep.github.io/aire-manana/?st=36&lang=es
 TRANSP:TRANSPARENT
 END:VEVENT
